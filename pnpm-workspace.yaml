@@ -207,7 +207,7 @@ catalog:
   comver-to-semver: ^2.0.0
   concurrently: 10.0.3
   cross-env: ^10.1.0
-  cross-spawn: ^7.0.6
+  cross-spawn: ^7.1.1
   # cspell 10.x requires Node.js >=22.18.0, above pnpm's supported floor of
   # Node.js >=22.13.
   cspell: 9.8.0
